@@ -7,5 +7,6 @@ Final project for "Me and Sustainability": measuring, visualizing and shrinking 
 - `report/` – power log report (CPU and graphics card watts by activity)
 - `web/` – the same page as a normal build and a low-carbon build
 - `slides.pdf` – process documentation
+- `poster.pdf` – pixel poster generated from the same grid data
 
 Data: NYISO real-time fuel mix (Dec 7–8, 2026) and my own power log. CO2 figures are rough estimates; see the notes on each page.
