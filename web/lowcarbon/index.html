@@ -1,0 +1,24 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Screen time (low-carbon build)</title><style>body{margin:0;background:#0e0f12;color:#ecebe6;font:17px/1.6 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px}h1{font-size:40px;line-height:1.1;margin:.2em 0}
+h2{margin-top:2em}.kicker,.foot,figcaption{color:#a3a29b;font-size:14px}.lead{font-size:20px}
+figure{margin:24px 0}.d{background:#7fd1b9}.d.hot{background:#f2a25c}
+img{width:100%;height:auto;display:block;mix-blend-mode:multiply;image-rendering:pixelated}a{color:#7fb4f5}</style><main>
+<p class="kicker">Me and Sustainability &middot; final project</p>
+<h1>What does my screen time cost?</h1>
+<p class="lead">I spend most of my day on a computer: games, TouchDesigner, video.
+None of it makes smoke I can see. This project tries to make it visible in three ways.</p>
+<h2>1. Measure it</h2>
+<p>A small logger reads my CPU and graphics card power every two seconds and
+records which program is in front. From that I can say how many watts each
+activity really costs, and what that is in dollars and CO&#8322;.</p>
+<h2>2. See where the power comes from</h2>
+<p>The images below are stills from a TouchDesigner piece driven by the New York
+grid operator's real-time fuel mix. Each band is one energy source and its height
+is its share. Clean sources flow smoothly; gas and oil churn and smoke.</p>
+<figure><div class='d'><img src='grid_cleanest.png' width=960 height=540 loading=lazy alt='Cleanest moment in the data'></div><figcaption><b>Cleanest moment in the data.</b> Dec 7, 5:00 am. 70% of New York's power is nuclear, hydro and wind. The fossil bands are thin.</figcaption></figure><figure><div class='d'><img src='grid_midday.png' width=960 height=540 loading=lazy alt='An ordinary midday'></div><figcaption><b>An ordinary midday.</b> Dec 7, 11:50 am. Demand is up and gas plants fill the gap: 40% fossil.</figcaption></figure><figure><div class='d hot'><img src='grid_dirtiest.png' width=960 height=540 loading=lazy alt='Dirtiest moment in the data'></div><figcaption><b>Dirtiest moment in the data.</b> Dec 8, 8:10 pm. Evening peak, 51% fossil. This is when I am usually gaming.</figcaption></figure>
+<h2>3. Make the page itself lighter</h2>
+<p>This page exists in two versions with the same words and the same three
+images. One is built the usual way. The other uses 1-bit dithered images, system
+fonts and no scripts. <a href="../compare.html">See the measured difference.</a></p>
+<p class="foot">Grid data: NYISO real-time fuel mix, statewide, Dec 7&ndash;8 2026.</p>
+</main></html>

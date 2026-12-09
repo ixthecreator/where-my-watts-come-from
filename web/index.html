@@ -1,0 +1,25 @@
+<!doctype html><html lang=en><meta charset=utf-8>
+<meta name=viewport content='width=device-width,initial-scale=1'><title>Same page, two weights</title>
+<style>body{margin:0;background:#0e0f12;color:#ecebe6;font:17px/1.6 system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px}h1{font-size:38px;margin:.2em 0}
+.hero{font-size:88px;font-weight:700;line-height:1;margin:.3em 0 .1em}.sub,.note{color:#a3a29b}
+.bars div{height:26px;border-radius:0 4px 4px 0;margin:6px 0 2px;min-width:3px}
+table{border-collapse:collapse;width:100%;margin:28px 0}th,td{text-align:right;padding:10px 12px;border-bottom:1px solid #2a2c33;font-variant-numeric:tabular-nums}
+th:first-child{text-align:left}thead th{color:#a3a29b;font-weight:500;font-size:14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}iframe{width:100%;height:520px;border:1px solid #2a2c33;border-radius:6px;background:#0e0f12}a{color:#7fb4f5}
+@media(max-width:700px){.pair{grid-template-columns:1fr}.hero{font-size:60px}}</style><main>
+<p class=sub>Me and Sustainability &middot; part 3: redesign</p><h1>Same page, two weights</h1>
+<p class=hero>65&times; lighter</p>
+<p class=sub>Same text, same three images. The low-carbon build sends 27 KB instead of 1,777 KB.</p>
+<div class=bars><span>Normal build &middot; 1,777 KB</span><div style="width:100%;background:#f47230"></div>
+<span>Normal build if images were JPEG &middot; 350 KB</span><div style="width:19.68%;background:#f2a600"></div>
+<span>Low-carbon build &middot; 27 KB</span><div style="width:1.54%;background:#00b894"></div></div>
+<div style="overflow-x:auto"><table><thead><tr><th>Build</th><th>Transfer size</th><th>CO&#8322; per view (est.)</th><th>CO&#8322; per 10,000 views (est.)</th></tr></thead><tbody><tr><th>Normal build (PNG as exported)</th><td>1,777 KB</td><td>0.652 g</td><td>6.5 kg</td></tr><tr><th>Normal build if images were JPEG</th><td>350 KB</td><td>0.128 g</td><td>1.3 kg</td></tr><tr><th>Low-carbon build</th><td>27 KB</td><td>0.010 g</td><td>0.1 kg</td></tr></tbody></table></div>
+<p class=note>Sizes are measured from the files in each folder. CO&#8322; figures are estimates from the Sustainable Web Design model
+(0.81 kWh per GB transferred, 442 g CO&#8322; per kWh global average). The model is rough; the ratio between the builds is the reliable part.
+Against a sensibly compressed JPEG version the low-carbon build is still 13&times; lighter.</p>
+<h2>What changed</h2><ul><li>Images: full-colour 1920px PNG &rarr; 960px, 1-bit ordered dither, tinted with one CSS colour</li>
+<li>Type: system font, no font files</li><li>No JavaScript, CSS inlined, images lazy-loaded</li></ul>
+<h2>Side by side</h2><div class=pair><div><a href="normal/index.html">Normal build</a><iframe src="normal/index.html" title="Normal build"></iframe></div>
+<div><a href="lowcarbon/index.html">Low-carbon build</a><iframe src="lowcarbon/index.html" title="Low-carbon build"></iframe></div></div>
+</main></html>
